@@ -1,0 +1,7 @@
+path: "/home/hwang/ros2_ws/opg_snack_sort_and_pick/snack_yolo/dataset_hd"
+train: images/train
+val: images/val
+names:
+  0: Kancho
+  1: Seereal
+  2: Chocosong
